@@ -1,0 +1,46 @@
+---
+title: "About Me"
+---
+
+::: {.about-header}
+<!-- CHANGE the image path below to your own photo -->
+![](files/profile.jpg){.profile-pic}
+
+## Your Name
+**Your Title / Position**
+Your Institution or Organization
+:::
+
+## Bio
+
+Write a few paragraphs about yourself here — your background, interests,
+and what drives your work.
+
+Paragraph two can go into more detail about your education, career path,
+or personal interests outside of work.
+
+## Education
+
+- **Ph.D. in [Field]**, [University], [Year]
+- **M.S./M.A. in [Field]**, [University], [Year]
+- **B.S./B.A. in [Field]**, [University], [Year]
+
+## Experience
+
+- **[Job Title]**, [Organization] — [Year–Present]
+- **[Job Title]**, [Organization] — [Year–Year]
+- **[Job Title]**, [Organization] — [Year–Year]
+
+## Skills & Interests
+
+- Skill or interest one
+- Skill or interest two
+- Skill or interest three
+
+## Contact
+
+- Email: [youremail@example.com](mailto:youremail@example.com)
+<!-- CHANGE the links below to your own profiles/files -->
+- CV: [Download PDF](files/cv.pdf)
+- GitHub: [github.com/yourusername](https://github.com/yourusername)
+- LinkedIn: [linkedin.com/in/yourusername](https://www.linkedin.com/in/yourusername)

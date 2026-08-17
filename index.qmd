@@ -1,0 +1,38 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero}
+# Hi, I'm Your Name {.hero-title}
+
+I'm a [your role, e.g., "researcher," "PhD student," "data scientist"] working on
+[short description of what you do]. {.hero-subtitle}
+
+<div class="hero-buttons">
+  <a href="about.qmd" class="btn btn-primary">About Me</a>
+  <a href="research.qmd" class="btn btn-outline">My Research</a>
+  <!-- CHANGE the link below to your CV file -->
+  <a href="files/cv.pdf" class="btn btn-outline">Download CV</a>
+</div>
+:::
+
+---
+
+## Welcome
+
+This is your landing page. Use this space for a short introduction, a headline
+project, or recent news/updates.
+
+### Recent Updates
+
+- **[Month Year]** — Short update or announcement.
+- **[Month Year]** — Short update or announcement.
+- **[Month Year]** — Short update or announcement.
+
+### Quick Links
+
+- [About Me](about.qmd)
+- [Research](research.qmd)
+<!-- Add more links to files as needed, e.g.: -->
+- [My CV](files/cv.pdf)

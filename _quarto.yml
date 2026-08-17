@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Your Name"                     # <-- CHANGE: your name or site title
+  site-url: "https://www.yourdomain.com" # <-- CHANGE: your domain name
+  description: "Personal and research website"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About Me
+      - href: research.qmd
+        text: Research
+    right:
+      # Update or remove these social/contact links as needed
+      - icon: envelope
+        href: mailto:youremail@example.com   # <-- CHANGE: your email
+      - icon: github
+        href: https://github.com/yourusername  # <-- CHANGE: your GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/yourusername  # <-- CHANGE: your LinkedIn
+
+  page-footer:
+    center: "© 2026 Your Name"  # <-- CHANGE: your name/copyright text
+
+format:
+  html:
+    theme: cosmo          # try: flatly, minty, litera, journal, sandstone, etc.
+    css: styles.css
+    toc: false
+    grid:
+      body-width: 900px

@@ -1,0 +1,50 @@
+---
+title: "Research"
+---
+
+## Research Interests
+
+Briefly describe your research areas and themes here — 2–3 sentences
+giving an overview of what you work on and why it matters.
+
+- Research theme one
+- Research theme two
+- Research theme three
+
+---
+
+## Publications
+
+### 2026
+
+1. **Your Name**, Coauthor Name. "Paper Title Goes Here." *Journal or Conference Name*, 2026.
+   <!-- CHANGE the link below to your file or DOI -->
+   [[PDF]](files/paper1.pdf) [[DOI]](https://doi.org/xxxxx)
+
+2. **Your Name**, Coauthor Name. "Another Paper Title." *Journal or Conference Name*, 2026.
+   [[PDF]](files/paper2.pdf) [[Code]](https://github.com/yourusername/repo)
+
+### 2025
+
+1. **Your Name**. "Earlier Paper Title." *Journal or Conference Name*, 2025.
+   [[PDF]](files/paper3.pdf)
+
+---
+
+## Projects
+
+### Project Name One
+Short description of the project, its goals, and outcomes.
+<!-- CHANGE the link below -->
+[Learn more / repo link](https://github.com/yourusername/project-one)
+
+### Project Name Two
+Short description of the project, its goals, and outcomes.
+[Learn more / repo link](https://github.com/yourusername/project-two)
+
+---
+
+## Talks & Presentations
+
+- "**Talk Title**," Conference/Event Name, City, Year. [[Slides]](files/talk1.pdf)
+- "**Talk Title**," Conference/Event Name, City, Year. [[Slides]](files/talk2.pdf)
