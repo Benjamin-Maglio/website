@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Benjamin Maglio",
+    "section": "",
+    "text": "Using carbon flux data and process-based models to estimate the impact of northern ecosystems on global carbon emissions. As part of the Permafrost Pathways project. I am developing the DVM-DOS-TEM model to integrate methane flux dynamics.\nMethods: Process-based modeling and field observations.\nSelected publications:\nMaglio, B.C., Rutter, R., Briones, V., Mullen, A., Chang, C.C., Rady, J.M., Carman, T., Edgar, C., Euskirchen, E.S., Watts, J.D. and Natali, S.M., 2026. Projected Methane Emissions From a Boreal Thermokarst Bog Are Sensitive to Carbon Substrate Availability, Distribution, and Transport Pathway Dominance. Global Change Biology, 32(4), p.e70880. https://doi.org/10.1111/gcb.70880"
+  },
+  {
+    "objectID": "research.html#permafrost-feedbacks",
+    "href": "research.html#permafrost-feedbacks",
+    "title": "Benjamin Maglio",
+    "section": "",
+    "text": "Using carbon flux data and process-based models to estimate the impact of northern ecosystems on global carbon emissions. As part of the Permafrost Pathways project. I am developing the DVM-DOS-TEM model to integrate methane flux dynamics.\nMethods: Process-based modeling and field observations.\nSelected publications:\nMaglio, B.C., Rutter, R., Briones, V., Mullen, A., Chang, C.C., Rady, J.M., Carman, T., Edgar, C., Euskirchen, E.S., Watts, J.D. and Natali, S.M., 2026. Projected Methane Emissions From a Boreal Thermokarst Bog Are Sensitive to Carbon Substrate Availability, Distribution, and Transport Pathway Dominance. Global Change Biology, 32(4), p.e70880. https://doi.org/10.1111/gcb.70880"
+  },
+  {
+    "objectID": "research.html#abrupt-thaw",
+    "href": "research.html#abrupt-thaw",
+    "title": "Benjamin Maglio",
+    "section": "Abrupt Permafrost Thaw",
+    "text": "Abrupt Permafrost Thaw\n\n\n\n\n\nInvestigating rapid landscape transitions and their ecological consequences.\nAbrupt permafrost thaw has been estimated to affect 20% of permafrost but impact up to 50% of permafrost carbon (Turetsky et al., 2020) yet remains absent from Earth System Models (Natali et al., 2019). As part of the Permafrost Discovery Gateway I am using big geospatial datasets to initialize models and predict the future carbon consequences of abrupt thaw features (e.g. ice wedge polygons, retrogressive thaw slumps).\nMethods: Process-based modeling and remote sensing."
+  },
+  {
+    "objectID": "research.html#hydrology",
+    "href": "research.html#hydrology",
+    "title": "Benjamin Maglio",
+    "section": "Hydrology and Carbon Cycling",
+    "text": "Hydrology and Carbon Cycling\n\n\n\n\n\nExploring how water redistribution regulates ecosystem function and carbon exchange.\nWetlands are the largest natural methane source, with their distribution often cited as the largest source of error in model predictions of methane emissions. I am using Arctic and Boreal landcover maps with new hydrological model processes to better contrain northern hydrology and its effect on permafrost carbon emissions.\nMethods: Process-based modeling, remote sensing, and field observations.\nSelected publications:\nMaglio, B. C, Rutter, R., Carman, T., Edgar, C.W., Euskirchen, E.S., Genet, H., Mullen, A., Briones, V., Jafarov, E. and Manies, K.L., 2024. Thermal and hydrological limitations on modeling carbon dynamics at wetland sites of discontinuous and continuous permafrost extent. In Proceedings of the 12th International Conference on Permafrost (pp. 248-256). https://doi.org/10.52381/ICOP2024.190.1\nBriones, V., Genet, H., Jafarov, E. E., Rogers, B. M., Watts, J. D., Virkkala, A.-M., Bartsch, A., Maglio, B. C., Rady, J., and Natali, S. M.: Fusing Regional and Global Datasets to Develop a Composite Land Cover Product Across High Latitudes, Earth Syst. Sci. Data Discuss. [preprint], https://doi.org/10.5194/essd-2025-226, 2025."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Benjamin Maglio",
+    "section": "",
+    "text": "Cryosphere\nMevenkamp, H., Maglio, B. C., et al. Exploring the effects of initial conditions-, structural-, and parameter-based model uncertainty on soil carbon storage in the continuous and discontinuous permafrost regions. Journal of Advances in Modeling Earth Systems. Accepted.\nMaglio, B.C., Rutter, R., Briones, V., Mullen, A., Chang, C.C., Rady, J.M., Carman, T., Edgar, C., Euskirchen, E.S., Watts, J.D. and Natali, S.M., 2026. Projected Methane Emissions From a Boreal Thermokarst Bog Are Sensitive to Carbon Substrate Availability, Distribution, and Transport Pathway Dominance. Global Change Biology, 32(4), p.e70880. https://doi.org/10.1111/gcb.70880\nCarman, T.B., Genet, H., Rutter, R.A., Jafarov, E., Euskirchen, E., Maglio, B. C., Clein, J., Briones, V., Mullen, A.L., Greaves, H. and McGuire, A.D., 2025. DVMDOSTEM v0. 8.3: a terrestrial ecosystem model designed to represent arctic, boreal and permafrost ecosystem dynamics. Journal of Open Source Software, 10(111), p.7667. https://doi.org/10.21105/joss.07667\nJafarov, E.E., Genet, H., Vesselinov, V.V., Briones, V., Kabeer, A., Mullen, A.L., Maglio, B. C., Carman, T., Rutter, R., Clein, J. and Chang, C.C., 2025. Estimation of above-and below-ground ecosystem parameters for DVM-DOS-TEM v0. 7.0 using MADS v1. 7.3. Geoscientific Model Development, 18(12), pp.3857-3875. https://doi.org/10.5194/gmd-18-3857-2025\nMaglio, B. C, Rutter, R., Carman, T., Edgar, C.W., Euskirchen, E.S., Genet, H., Mullen, A., Briones, V., Jafarov, E. and Manies, K.L., 2024. Thermal and hydrological limitations on modeling carbon dynamics at wetland sites of discontinuous and continuous permafrost extent. In Proceedings of the 12th International Conference on Permafrost (pp. 248-256). https://doi.org/10.52381/ICOP2024.190.1\n\n\nSemiconductors\nMacGillivray, A. C., Bishop, M. W., Holzman, J. F., Maglio, B. C., et al. Integration and Application of Multi-Quantum-Well Modulators and Micro-Retroreflector Surfaces. IEEE Journal of Selected Topics in Quantum Electronics. Accepted.\nMaglio, B. C., Quintana, C., Thueux, Y. and Smowton, P.M., 2024. Photovoltaic modulating retroreflectors for low power consumption free space optical communication systems. IEEE Journal of Quantum Electronics, 60(5), pp.1-9. https://doi.org/10.1109/JQE.2024.3374101\nMaglio, B. C., Jarvis, L., Tang, M., Liu, H. and Smowton, P.M., 2024. Modelling the effects of p-modulation doping in InAs/InGaAs quantum dot devices. Optical and Quantum Electronics, 56(4), p.687. https://doi.org/10.1007/s11082-024-06362-2\nMacGillivray, A.C., Lesack, N.I., Hristovski, I.R., Jenne, M.F., Maglio, B. C., Gorgani, S. and Holzman, J.F., 2022. Band-edge absorption characteristics of semi-insulating indium phosphide under unified Franz-Keldysh and Einstein models. Physical Review B, 105(15), p.155203. https://doi.org/10.1103/PhysRevB.105.155203\nMaglio, B. C. Electroabsorption modulators and laser diodes for free space optics and on-chip applications. PhD Thesis (2022) https://orca.cardiff.ac.uk/id/eprint/154270\nMariana, B., Benjamin, M. and Pablo Alejandro, C.C., 2020. Latest advances in optical frequency combs based on quadratic non‐linearity. IET Optoelectronics, 14(3), pp.143-147. https://doi.org/10.1049/iet-opt.2019.0078"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Research Scientist Institute of Arctic and Alpine Research, University of Colorado Boulder\nInstitute of Arctic Biology, University of Alaska Fairbanks"
+  },
+  {
+    "objectID": "about.html#benjamin-maglio",
+    "href": "about.html#benjamin-maglio",
+    "title": "About Me",
+    "section": "",
+    "text": "Research Scientist Institute of Arctic and Alpine Research, University of Colorado Boulder\nInstitute of Arctic Biology, University of Alaska Fairbanks"
+  },
+  {
+    "objectID": "about.html#bio",
+    "href": "about.html#bio",
+    "title": "About Me",
+    "section": "Bio",
+    "text": "Bio\nMy research focuses on combining field and remote sensing data to better understand Arctic and alpine processes with multi-scale impacts. I evaluate environmental changes at the site- and landscape-scale while considering abrupt shifts that vary temporally. My work considers: 1). permafrost carbon climate feedbacks through site-level methane flux modeling, 2). Spatial heterogeneity in thawing landscapes, 3). Disturbance mechanics and recovery trajectories, and 4). Snow-soil-water interactions and the resilience of alpine landscapes. My background in semiconductor physics has prepared me for the rigors of polar science and given me insight into future environmental sensing applications."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Optoelectronics, Cardiff University, [2023]\nB.S. in Physics, Cardiff University, [2016]"
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About Me",
+    "section": "Experience",
+    "text": "Experience\n\nResearch Scientist, Institute of Arctic and Alpine Research, University of Colorado Boulder — [2026–Present]\nPostdoctoral Fellow, Institute of Arctic Biology, University of Alaska Fairbanks — [2023-Present]\nResearch Associate, School of Physics and Astronomy, Cardiff University — [2023]\nResearch Assistant, School of Physics and Astronomy, Cardiff University — [2022]\nLaboratory Technician, School of Physics and Astronomy, Cardiff University — [2017-2018]\nIntern Physicist, General Electric, Energy Connections — [2016-2017]"
+  },
+  {
+    "objectID": "about.html#skills-interests",
+    "href": "about.html#skills-interests",
+    "title": "About Me",
+    "section": "Skills & Interests",
+    "text": "Skills & Interests\n\nPermafrost ecology\nProcess-based modeling\nRemote sensing\nSensor development"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About Me",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: ben.maglio@colorado.edu \nGitHub: github.com/benjamin-maglio\nLinkedIn: https://www.linkedin.com/in/benjamin-maglio-a4490275/"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Benjamin Maglio",
+    "section": "",
+    "text": "Understanding changing northern landscapes\n\n\nPermafrost · Ecosystem science · Earth system modeling\n\n\nExplore my research"
+  },
+  {
+    "objectID": "index.html#from-processes-to-predictions",
+    "href": "index.html#from-processes-to-predictions",
+    "title": "Benjamin Maglio",
+    "section": "From processes to predictions",
+    "text": "From processes to predictions\nI am a physicist and ecologist investigating how physical and biological processes interact to shape northern ecosystems.\nMy research integrates field observations, remote sensing and process-based modeling to understand environmental change across spatial and temporal scales, from individual soil processes to the global carbon cycle."
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Benjamin Maglio",
+    "section": "Research",
+    "text": "Research\n\n\n\n\nPermafrost–climate feedbacks\nUnderstanding the role of northern ecosystems in the global carbon cycle.\nLearn more\n\n\n\n\n\nAbrupt permafrost thaw\nInvestigating rapid landscape transitions and their ecological consequences.\nLearn more\n\n\n\n\n\nHydrology and carbon cycling\nExploring how water redistribution regulates ecosystem function and carbon exchange.\nLearn more"
+  }
+]

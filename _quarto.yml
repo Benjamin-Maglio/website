@@ -1,36 +1,55 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
+    - files/
 
 website:
-  title: "Your Name"                     # <-- CHANGE: your name or site title
-  site-url: "https://www.yourdomain.com" # <-- CHANGE: your domain name
-  description: "Personal and research website"
+  title: "Benjamin Maglio"
+  site-url: "https://www.benjaminmaglio.com"
+  description: "Permafrost, ecosystem science and Earth system modeling"
 
   navbar:
+    background: "#203b42"
+    foreground: "#ffffff"
+
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About Me
       - href: research.qmd
         text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: about.qmd
+        text: About
+      # - href: files/cv.pdf
+      #   text: CV
+
     right:
-      # Update or remove these social/contact links as needed
-      - icon: envelope
-        href: mailto:youremail@example.com   # <-- CHANGE: your email
       - icon: github
-        href: https://github.com/yourusername  # <-- CHANGE: your GitHub
-      - icon: linkedin
-        href: https://www.linkedin.com/in/yourusername  # <-- CHANGE: your LinkedIn
+        href: https://github.com/Benjamin-Maglio
+      - icon: envelope
+        href: mailto:ben.maglio@colorado.edu
 
   page-footer:
-    center: "© 2026 Your Name"  # <-- CHANGE: your name/copyright text
+    left: "© 2026 Ben Maglio"
+    right: "Built with Quarto"
+    background: "#203b42"
+    foreground: "#ffffff"
+
+  search: true
 
 format:
   html:
-    theme: cosmo          # try: flatly, minty, litera, journal, sandstone, etc.
+    theme:
+      - flatly
+      - custom.scss
     css: styles.css
     toc: false
+    smooth-scroll: true
+
     grid:
-      body-width: 900px
+      body-width: 1100px
+      margin-width: 200px
+      gutter-width: 1.5rem

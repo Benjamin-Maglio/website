@@ -4,35 +4,84 @@ page-layout: full
 ---
 
 ::: {.hero}
-# Hi, I'm Your Name {.hero-title}
 
-I'm a [your role, e.g., "researcher," "PhD student," "data scientist"] working on
-[short description of what you do]. {.hero-subtitle}
+# Benjamin Maglio {.hero-title}
 
-<div class="hero-buttons">
-  <a href="about.qmd" class="btn btn-primary">About Me</a>
-  <a href="research.qmd" class="btn btn-outline">My Research</a>
-  <!-- CHANGE the link below to your CV file -->
-  <a href="files/cv.pdf" class="btn btn-outline">Download CV</a>
-</div>
+::: {.hero-subtitle}
+Understanding changing northern landscapes
 :::
 
----
+::: {.hero-description}
+Permafrost · Ecosystem science · Earth system modeling
+:::
 
-## Welcome
+::: {.hero-buttons}
 
-This is your landing page. Use this space for a short introduction, a headline
-project, or recent news/updates.
+[Explore my research](research.qmd){.btn .btn-light}
 
-### Recent Updates
+<!--[Curriculum vitae](files/cv.pdf){.btn .btn-outline-light}-->
 
-- **[Month Year]** — Short update or announcement.
-- **[Month Year]** — Short update or announcement.
-- **[Month Year]** — Short update or announcement.
+:::
+:::
 
-### Quick Links
+::: {.home-intro}
 
-- [About Me](about.qmd)
-- [Research](research.qmd)
-<!-- Add more links to files as needed, e.g.: -->
-- [My CV](files/cv.pdf)
+### New Associate Editor of [Arctic, Antarctic, and Alpine Research](https://www.tandfonline.com/journals/uaar20)!
+
+## From processes to predictions
+
+I am a physicist and ecologist investigating how
+physical and biological processes interact to shape
+northern ecosystems.
+
+My research integrates field observations, remote
+sensing and process-based modeling to understand
+environmental change across spatial and temporal
+scales, from individual soil processes to the
+global carbon cycle.
+
+:::
+
+## Research
+
+::: {.research-grid}
+
+::: {.research-card}
+
+![](images/permafrost.jpg){fig-alt="Northern permafrost landscape"}
+
+### Permafrost–climate feedbacks
+
+Understanding the role of northern ecosystems
+in the global carbon cycle.
+
+[Learn more](research.qmd#permafrost-feedbacks)
+
+:::
+
+::: {.research-card}
+
+![](images/abrupt-thaw.jpg){fig-alt="Abrupt permafrost thaw"}
+
+### Abrupt permafrost thaw
+
+Investigating rapid landscape transitions and
+their ecological consequences.
+
+[Learn more](research.qmd#abrupt-thaw)
+
+:::
+
+::: {.research-card}
+
+![](images/hydrology.jpg){fig-alt="Polygonal tundra wetlands"}
+
+### Hydrology and carbon cycling
+
+Exploring how water redistribution regulates
+ecosystem function and carbon exchange.
+
+[Learn more](research.qmd#hydrology)
+
+:::
+:::

@@ -1,0 +1,73 @@
+/*-- scss:defaults --*/
+
+// Color palette
+$fjord: #203b42;
+$tundra: #52796f;
+$glacier: #849eaa;
+$offwhite: #fafbf9;
+$charcoal: #263238;
+
+// Global colors
+$body-bg: $offwhite;
+$body-color: $charcoal;
+$primary: $fjord;
+$secondary: $tundra;
+$link-color: #35685d;
+
+// Typography
+$font-family-sans-serif: "Source Sans 3", sans-serif;
+$headings-font-family: "Source Sans 3", sans-serif;
+$headings-font-weight: 600;
+$headings-color: $fjord;
+
+$font-size-base: 1.05rem;
+$line-height-base: 1.65;
+
+// Components
+$border-radius: 0.3rem;
+$navbar-bg: $fjord;
+$navbar-fg: #ffffff;
+
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+.navbar {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  border-bottom: none;
+  margin-top: 2.5rem;
+}
+
+p {
+  margin-bottom: 1.2rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.nav-footer {
+  font-size: 0.9rem;
+}

@@ -1,50 +1,80 @@
----
-title: "Research"
----
+## Permafrost–Climate Feedbacks {#permafrost-feedbacks}
 
-## Research Interests
+::: {.grid}
 
-Briefly describe your research areas and themes here — 2–3 sentences
-giving an overview of what you work on and why it matters.
+::: {.g-col-12 .g-col-md-5}
 
-- Research theme one
-- Research theme two
-- Research theme three
+![](images/permafrost.jpg)
 
----
+:::
 
-## Publications
+::: {.g-col-12 .g-col-md-7}
 
-### 2026
+### How do northern ecosystems influence the global carbon budget?
 
-1. **Your Name**, Coauthor Name. "Paper Title Goes Here." *Journal or Conference Name*, 2026.
-   <!-- CHANGE the link below to your file or DOI -->
-   [[PDF]](files/paper1.pdf) [[DOI]](https://doi.org/xxxxx)
+Using carbon flux data and process-based models to estimate the impact of northern ecosystems on global carbon emissions. As part of the [Permafrost Pathways project](https://permafrost.woodwellclimate.org/).
+I am developing the [DVM-DOS-TEM model](https://github.com/uaf-arctic-eco-modeling/dvm-dos-tem) to integrate methane flux dynamics.  
 
-2. **Your Name**, Coauthor Name. "Another Paper Title." *Journal or Conference Name*, 2026.
-   [[PDF]](files/paper2.pdf) [[Code]](https://github.com/yourusername/repo)
+**Methods:** Process-based modeling and field observations.
 
-### 2025
+**Selected publications:** 
 
-1. **Your Name**. "Earlier Paper Title." *Journal or Conference Name*, 2025.
-   [[PDF]](files/paper3.pdf)
+Maglio, B.C., Rutter, R., Briones, V., Mullen, A., Chang, C.C., Rady, J.M., Carman, T., Edgar, C., Euskirchen, E.S., Watts, J.D. and Natali, S.M., 2026. Projected Methane Emissions From a Boreal Thermokarst Bog Are Sensitive to Carbon Substrate Availability, Distribution, and Transport Pathway Dominance. Global Change Biology, 32(4), p.e70880. [https://doi.org/10.1111/gcb.70880](https://doi.org/10.1111/gcb.70880) 
 
----
+:::
+:::
 
-## Projects
+## Abrupt Permafrost Thaw {#abrupt-thaw}
 
-### Project Name One
-Short description of the project, its goals, and outcomes.
-<!-- CHANGE the link below -->
-[Learn more / repo link](https://github.com/yourusername/project-one)
+::: {.grid}
 
-### Project Name Two
-Short description of the project, its goals, and outcomes.
-[Learn more / repo link](https://github.com/yourusername/project-two)
+::: {.g-col-12 .g-col-md-5}
 
----
+![](images/abrupt-thaw.jpg)
 
-## Talks & Presentations
+:::
 
-- "**Talk Title**," Conference/Event Name, City, Year. [[Slides]](files/talk1.pdf)
-- "**Talk Title**," Conference/Event Name, City, Year. [[Slides]](files/talk2.pdf)
+::: {.g-col-12 .g-col-md-7}
+
+### Investigating rapid landscape transitions and their ecological consequences.
+
+Abrupt permafrost thaw has been estimated to affect 20% of permafrost but impact up to 50% of permafrost carbon [(Turetsky et al., 2020)](https://www.nature.com/articles/s41561-019-0526-0) 
+yet remains absent from Earth System Models [(Natali et al., 2019)](https://www.nature.com/articles/s41558-019-0592-8). As part of the [Permafrost Discovery Gateway](https://arcticdata.io/catalog/portals/permafrost)
+I am using big geospatial datasets to initialize models and predict the future carbon consequences of abrupt thaw features (e.g. ice wedge polygons, retrogressive thaw slumps).
+
+**Methods:** Process-based modeling and remote sensing.
+
+<!-- **Selected publications:** Insert references here. -->
+
+:::
+:::
+
+## Hydrology and Carbon Cycling {#hydrology}
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-5}
+
+![](images/hydrology.jpg)
+
+:::
+
+::: {.g-col-12 .g-col-md-7}
+
+### Exploring how water redistribution regulates ecosystem function and carbon exchange.
+
+Wetlands are the largest natural methane source, with their distribution often cited as the largest source of error in model predictions of methane emissions. I am using Arctic and Boreal landcover 
+maps with new hydrological model processes to better contrain northern hydrology and its effect on permafrost carbon emissions.
+
+**Methods:** Process-based modeling, remote sensing,
+and field observations.
+
+**Selected publications:** 
+
+Maglio, B. C, Rutter, R., Carman, T., Edgar, C.W., Euskirchen, E.S., Genet, H., Mullen, A., Briones, V., Jafarov, E. and Manies, K.L., 2024. Thermal and hydrological limitations on modeling carbon dynamics at wetland sites of discontinuous and continuous permafrost extent. In Proceedings of the 12th International Conference on Permafrost (pp. 248-256). [https://doi.org/10.52381/ICOP2024.190.1](https://doi.org/10.52381/ICOP2024.190.1)
+
+Briones, V., Genet, H., Jafarov, E. E., Rogers, B. M., Watts, J. D., Virkkala, A.-M., Bartsch, A., Maglio, B. C., Rady, J., and Natali, S. M.: Fusing Regional and Global Datasets to Develop a Composite Land Cover Product Across High Latitudes, Earth Syst. Sci. Data Discuss. [preprint], [https://doi.org/10.5194/essd-2025-226](https://doi.org/10.5194/essd-2025-226), 2025.
+
+
+:::
+:::

@@ -1,0 +1,21 @@
+/.quarto/
+**/*.quarto_ipynb
+
+# Installation packages
+*.deb
+
+# Quarto temporary files
+.quarto/
+**/.quarto/
+.quarto_ipynb
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

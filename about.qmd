@@ -4,43 +4,43 @@ title: "About Me"
 
 ::: {.about-header}
 <!-- CHANGE the image path below to your own photo -->
-![](files/profile.jpg){.profile-pic}
+![](images/profile_picture.jpg){.profile-pic}
 
-## Your Name
-**Your Title / Position**
-Your Institution or Organization
+## Benjamin Maglio
+**Research Scientist**
+Institute of Arctic and Alpine Research, University of Colorado Boulder
+
+Institute of Arctic Biology, University of Alaska Fairbanks
 :::
 
 ## Bio
 
-Write a few paragraphs about yourself here — your background, interests,
-and what drives your work.
-
-Paragraph two can go into more detail about your education, career path,
-or personal interests outside of work.
+My research focuses on combining field and remote sensing data to better understand Arctic and alpine processes with multi-scale impacts. I evaluate environmental changes at the site- and landscape-scale while considering abrupt shifts that vary temporally.  My work considers: 1). permafrost carbon climate feedbacks through site-level methane flux modeling, 2). Spatial heterogeneity in thawing landscapes, 3). Disturbance mechanics and recovery trajectories, and 4). Snow-soil-water interactions and the resilience of alpine landscapes. My background in semiconductor physics has prepared me for the rigors of polar science and given me insight into future environmental sensing applications.
 
 ## Education
 
-- **Ph.D. in [Field]**, [University], [Year]
-- **M.S./M.A. in [Field]**, [University], [Year]
-- **B.S./B.A. in [Field]**, [University], [Year]
+- **Ph.D. in Optoelectronics**, Cardiff University, [2023]
+- **B.S. in Physics**, Cardiff University, [2016]
 
 ## Experience
 
-- **[Job Title]**, [Organization] — [Year–Present]
-- **[Job Title]**, [Organization] — [Year–Year]
-- **[Job Title]**, [Organization] — [Year–Year]
+- **Research Scientist**, Institute of Arctic and Alpine Research, University of Colorado Boulder — [2026–Present]
+- **Postdoctoral Fellow**, Institute of Arctic Biology, University of Alaska Fairbanks — [2023-Present]
+- **Research Associate**, School of Physics and Astronomy, Cardiff University — [2023]
+- **Research Assistant**, School of Physics and Astronomy, Cardiff University — [2022]
+- **Laboratory Technician**, School of Physics and Astronomy, Cardiff University — [2017-2018]
+- **Intern Physicist**, General Electric, Energy Connections — [2016-2017]
 
 ## Skills & Interests
 
-- Skill or interest one
-- Skill or interest two
-- Skill or interest three
+- Permafrost ecology
+- Process-based modeling
+- Remote sensing
+- Sensor development
 
 ## Contact
 
-- Email: [youremail@example.com](mailto:youremail@example.com)
+- Email: [ben.maglio@colorado.edu](mailto:ben.maglio@colorado.edu)
 <!-- CHANGE the links below to your own profiles/files -->
-- CV: [Download PDF](files/cv.pdf)
-- GitHub: [github.com/yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourusername](https://www.linkedin.com/in/yourusername)
+- GitHub: [github.com/benjamin-maglio](https://github.com/benjamin-maglio)
+- LinkedIn: [https://www.linkedin.com/in/benjamin-maglio-a4490275/](https://www.linkedin.com/in/benjamin-maglio-a4490275/)

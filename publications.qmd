@@ -1,0 +1,25 @@
+### Cryosphere
+
+Mevenkamp, H., Maglio, B. C., et al. Exploring the effects of initial conditions-, structural-, and parameter-based model uncertainty on soil carbon storage in the continuous and discontinuous permafrost regions. Journal of Advances in Modeling Earth Systems. Accepted.
+
+Maglio, B.C., Rutter, R., Briones, V., Mullen, A., Chang, C.C., Rady, J.M., Carman, T., Edgar, C., Euskirchen, E.S., Watts, J.D. and Natali, S.M., 2026. Projected Methane Emissions From a Boreal Thermokarst Bog Are Sensitive to Carbon Substrate Availability, Distribution, and Transport Pathway Dominance. Global Change Biology, 32(4), p.e70880. [https://doi.org/10.1111/gcb.70880](https://doi.org/10.1111/gcb.70880)
+
+Carman, T.B., Genet, H., Rutter, R.A., Jafarov, E., Euskirchen, E., Maglio, B. C., Clein, J., Briones, V., Mullen, A.L., Greaves, H. and McGuire, A.D., 2025. DVMDOSTEM v0. 8.3: a terrestrial ecosystem model designed to represent arctic, boreal and permafrost ecosystem dynamics. Journal of Open Source Software, 10(111), p.7667. [https://doi.org/10.21105/joss.07667](https://doi.org/10.21105/joss.07667)
+
+Jafarov, E.E., Genet, H., Vesselinov, V.V., Briones, V., Kabeer, A., Mullen, A.L., Maglio, B. C., Carman, T., Rutter, R., Clein, J. and Chang, C.C., 2025. Estimation of above-and below-ground ecosystem parameters for DVM-DOS-TEM v0. 7.0 using MADS v1. 7.3. Geoscientific Model Development, 18(12), pp.3857-3875. [https://doi.org/10.5194/gmd-18-3857-2025](https://doi.org/10.5194/gmd-18-3857-2025)
+
+Maglio, B. C, Rutter, R., Carman, T., Edgar, C.W., Euskirchen, E.S., Genet, H., Mullen, A., Briones, V., Jafarov, E. and Manies, K.L., 2024. Thermal and hydrological limitations on modeling carbon dynamics at wetland sites of discontinuous and continuous permafrost extent. In Proceedings of the 12th International Conference on Permafrost (pp. 248-256). [https://doi.org/10.52381/ICOP2024.190.1](https://doi.org/10.52381/ICOP2024.190.1)
+
+### Semiconductors
+
+MacGillivray, A. C., Bishop, M. W., Holzman, J. F., Maglio, B. C., et al. Integration and Application of Multi-Quantum-Well Modulators and Micro-Retroreflector Surfaces. IEEE Journal of Selected Topics in Quantum Electronics. Accepted.
+
+Maglio, B. C., Quintana, C., Thueux, Y. and Smowton, P.M., 2024. Photovoltaic modulating retroreflectors for low power consumption free space optical communication systems. IEEE Journal of Quantum Electronics, 60(5), pp.1-9. [https://doi.org/10.1109/JQE.2024.3374101](https://doi.org/10.1109/JQE.2024.3374101)
+
+Maglio, B. C., Jarvis, L., Tang, M., Liu, H. and Smowton, P.M., 2024. Modelling the effects of p-modulation doping in InAs/InGaAs quantum dot devices. Optical and Quantum Electronics, 56(4), p.687. [https://doi.org/10.1007/s11082-024-06362-2](https://doi.org/10.1007/s11082-024-06362-2)
+
+MacGillivray, A.C., Lesack, N.I., Hristovski, I.R., Jenne, M.F., Maglio, B. C., Gorgani, S. and Holzman, J.F., 2022. Band-edge absorption characteristics of semi-insulating indium phosphide under unified Franz-Keldysh and Einstein models. Physical Review B, 105(15), p.155203. [https://doi.org/10.1103/PhysRevB.105.155203](https://doi.org/10.1103/PhysRevB.105.155203)
+
+Maglio, B. C. Electroabsorption modulators and laser diodes for free space optics and on-chip applications. PhD Thesis (2022) [https://orca.cardiff.ac.uk/id/eprint/154270](https://orca.cardiff.ac.uk/id/eprint/154270)   
+
+Mariana, B., Benjamin, M. and Pablo Alejandro, C.C., 2020. Latest advances in optical frequency combs based on quadratic non‐linearity. IET Optoelectronics, 14(3), pp.143-147. [https://doi.org/10.1049/iet-opt.2019.0078](https://doi.org/10.1049/iet-opt.2019.0078)
